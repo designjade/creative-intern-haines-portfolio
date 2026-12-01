@@ -6,7 +6,7 @@ Portfolio curated for the Creative Internship at Haines, London.
 
 ## View Portfolio
 
-[Explore the interactive portfolio](https://designjade.github.io/creative-internship-haines-portfolio/)
+[Explore the interactive portfolio](https://designjade.github.io/creative-intern-haines-portfolio/)
 
 ## Selected Projects
 
